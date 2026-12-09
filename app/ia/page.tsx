@@ -501,7 +501,7 @@ export default function IaPage() {
         <div className="container">
           <Reveal>
             <div className="eyebrow">Por que UNIDAX</div>
-            <h2>35 anos construindo tecnologia que funciona na prática.</h2>
+            <h2>+35 anos de experiência construindo soluções com tecnologia que funciona na prática.</h2>
           </Reveal>
           <div className="ia-why-grid" style={{ marginTop: 40 }}>
             {/* Coluna de texto */}

@@ -1,4 +1,4 @@
-﻿:root{--red:#dc2747;--red2:#f13b59;--gold:#f4ad1b;--ink:#09131b;--ink2:#101e28;--text:#15212a;--muted:#64717b;--soft:#f6f7f8;--line:#e4e8ec;--white:#fff;--max:1180px;--radius:18px;--shadow:0 24px 70px rgba(9,19,27,.11)}
+:root{--red:#dc2747;--red2:#f13b59;--gold:#f4ad1b;--ink:#09131b;--ink2:#101e28;--text:#15212a;--muted:#64717b;--soft:#f6f7f8;--line:#e4e8ec;--white:#fff;--max:1180px;--radius:18px;--shadow:0 24px 70px rgba(9,19,27,.11)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:#fff;font-family:var(--font-manrope),Arial,Helvetica,sans-serif;line-height:1.55}body.menu-open{overflow:hidden}a{text-decoration:none;color:inherit}button,input,textarea{font:inherit}img{max-width:100%;display:block}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 h1,h2,h3,h4{font-family:var(--font-space),Arial,Helvetica,sans-serif;line-height:1.03;letter-spacing:-.045em;margin:0}h1{font-size:clamp(48px,6vw,82px)}h2{font-size:clamp(36px,4.4vw,58px)}h3{font-size:20px}p{margin:14px 0;color:var(--muted)}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--red);font-size:10px;line-height:1;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}.eyebrow.light{color:#ff7890}.section{padding:96px 0}.section-sm{padding:64px 0}.btn{min-height:50px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;font-size:12px;font-weight:800;transition:.25s ease;white-space:nowrap}.btn svg{width:17px;height:17px}.btn-primary{background:var(--red);color:#fff;box-shadow:0 14px 34px rgba(220,39,71,.25)}.btn-primary:hover{background:#bc1e3c;transform:translateY(-2px)}.btn-outline{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff}.btn-light{background:#fff;color:var(--ink)}.btn-light:hover,.btn-outline:hover{transform:translateY(-2px)}.link{display:inline-flex;align-items:center;gap:7px;color:var(--red);font-size:11px;font-weight:800}.link svg{width:15px;transition:.2s}.link:hover svg{transform:translateX(4px)}
 /* Header */
@@ -622,4 +622,206 @@ body.menu-open{overflow:hidden}
   .solucoes-step strong    { margin-top: 10px; }
   .solucoes-step p         { grid-column: 2; max-width: 100%; }
   .solucoes-segments       { grid-template-columns: 1fr; gap: 16px; }
+}
+
+
+/* ============================================================
+   Página /servicos — V4.5
+   ============================================================ */
+
+/* Barra de impacto */
+.srv-impact-bar { background: var(--soft); border-bottom: 1px solid var(--line); }
+.srv-impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-left: 1px solid var(--line); }
+.srv-impact-item { padding: 28px 20px; border-right: 1px solid var(--line); text-align: center; }
+.srv-impact-item strong { display: block; font-size: clamp(32px, 4vw, 48px); font-family: var(--font-space); letter-spacing: -.06em; color: var(--red); line-height: 1; }
+.srv-impact-item span { display: block; font-size: 11px; color: var(--muted); line-height: 1.5; margin-top: 8px; max-width: 180px; margin-left: auto; margin-right: auto; }
+
+/* Layout introdução */
+.srv-intro-layout { display: grid; grid-template-columns: 1fr 400px; gap: 60px; align-items: center; }
+.srv-visual-panel { background: #0b1720; border-radius: 16px; padding: 22px 20px; border: 1px solid rgba(255,255,255,.08); }
+.srv-visual-label { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 14px; }
+.srv-svg-illustration { width: 100%; height: auto; display: block; }
+
+/* Grid de serviços */
+.srv-services-section { background: var(--soft); }
+.srv-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+.srv-service-card {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px;
+  display: flex; flex-direction: column; gap: 10px; transition: .25s; height: 100%; position: relative;
+}
+.srv-service-card::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  border-radius: 16px 16px 0 0; background: linear-gradient(90deg, var(--red), var(--gold));
+}
+.srv-service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.srv-service-icon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; flex: none; margin-bottom: 4px;
+}
+.srv-service-icon svg { width: 20px; height: 20px; }
+.srv-service-num { font-size: 10px; color: var(--red); font-weight: 900; letter-spacing: .14em; }
+.srv-service-card h3 { font-size: 18px; line-height: 1.25; }
+.srv-service-card p { font-size: 13px; line-height: 1.65; flex: 1; }
+.srv-service-card .link { margin-top: auto; padding-top: 8px; }
+
+/* Por que UNIDAX */
+.srv-why { background: #fff; }
+.srv-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; }
+.srv-why-card { border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: .25s; }
+.srv-why-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.srv-why-icon { width: 44px; height: 44px; border-radius: 50%; background: rgba(220,39,71,.08); color: var(--red); display: grid; place-items: center; margin-bottom: 16px; }
+.srv-why-icon svg { width: 20px; height: 20px; }
+.srv-why-card h3 { font-size: 15px; margin-bottom: 8px; }
+.srv-why-card p { font-size: 12px; line-height: 1.65; margin: 0; }
+
+/* Nuvem de tecnologias (dentro DarkPanel) */
+.srv-tech-cloud { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 32px; }
+.srv-tech-item { min-height: 64px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; color: #fff; }
+.srv-tech-icon { width: 34px; height: 34px; border-radius: 9px; background: rgba(244,173,27,.11); color: var(--gold); display: grid; place-items: center; font-size: 11px; flex: none; }
+
+/* Seção IA + Serviços */
+.srv-ai-section { background: var(--soft); }
+.srv-ai-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+.srv-ai-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.srv-ai-card {
+  background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 14px; padding: 22px;
+  display: flex; flex-direction: column; gap: 8px; transition: .25s;
+}
+.srv-ai-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.srv-ai-tag { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; display: inline-block; align-self: flex-start; }
+.srv-ai-card h3 { font-size: 15px; line-height: 1.3; margin: 0; }
+.srv-ai-card p { font-size: 12px; line-height: 1.65; margin: 0; }
+
+/* Responsividade /servicos */
+@media (max-width: 1020px) {
+  .srv-impact-grid { grid-template-columns: repeat(2, 1fr); }
+  .srv-intro-layout { grid-template-columns: 1fr; }
+  .srv-intro-visual { display: none; }
+  .srv-service-grid { grid-template-columns: repeat(2, 1fr); }
+  .srv-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .srv-tech-cloud { grid-template-columns: repeat(2, 1fr); }
+  .srv-ai-layout { grid-template-columns: 1fr; }
+  .srv-ai-cards { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+  .srv-impact-grid { grid-template-columns: 1fr 1fr; border-left: 0; background: var(--line); gap: 1px; }
+  .srv-impact-item { background: var(--soft); padding: 18px 10px; }
+  .srv-service-grid { grid-template-columns: 1fr; }
+  .srv-why-grid { grid-template-columns: 1fr; }
+  .srv-tech-cloud { grid-template-columns: repeat(2, 1fr); }
+  .srv-ai-cards { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   Página /solucoes — componentes enriquecidos V4.5
+   ============================================================ */
+
+/* Proposta de valor */
+.sol-value { background: #fff; }
+.sol-value-layout { display: grid; grid-template-columns: 1fr 380px; gap: 64px; align-items: start; }
+.sol-differentials { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 32px; }
+.sol-diff-card {
+  background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 14px; padding: 22px;
+  display: flex; flex-direction: column; gap: 10px; transition: .25s;
+}
+.sol-diff-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.sol-diff-icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; flex: none; }
+.sol-diff-icon svg { width: 18px; height: 18px; }
+.sol-diff-card h3 { font-size: 16px; }
+.sol-diff-card p { font-size: 12px; line-height: 1.65; margin: 0; }
+
+/* Visual panel */
+.sol-visual-panel { background: #0b1720; border-radius: 16px; padding: 22px 20px; border: 1px solid rgba(255,255,255,.08); }
+.sol-visual-label { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 14px; }
+.sol-svg-illustration { width: 100%; height: auto; display: block; }
+.sol-visual-legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.sol-legend-item { display: flex; align-items: center; gap: 6px; font-size: 10px; color: rgba(255,255,255,.5); }
+.sol-legend-item i { width: 10px; height: 10px; border-radius: 50%; display: block; flex: none; }
+
+/* Card com ícone */
+.sol-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.sol-card-icon { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; flex: none; }
+.sol-card-icon svg { width: 16px; height: 16px; }
+
+/* FAQ de soluções */
+.sol-faq { background: var(--soft); }
+
+/* Responsividade /solucoes */
+@media (max-width: 1020px) {
+  .sol-value-layout { grid-template-columns: 1fr; }
+  .sol-value-visual { display: none; }
+  .sol-differentials { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+@media (max-width: 700px) {
+  .sol-differentials { grid-template-columns: 1fr; gap: 10px; margin-top: 24px; }
+  .sol-diff-card { padding: 18px; }
+}
+
+
+/* ============================================================
+   Landing Pages /servicos/[slug] e /ia/[slug] — V4.5
+   ============================================================ */
+
+/* Barra de impacto */
+.lp-impact-bar { background: var(--soft); border-bottom: 1px solid var(--line); }
+.lp-impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-left: 1px solid var(--line); }
+.lp-impact-item { padding: 24px 20px; border-right: 1px solid var(--line); text-align: center; }
+.lp-impact-item strong { display: block; font-size: clamp(28px, 3.5vw, 42px); font-family: var(--font-space); letter-spacing: -.06em; color: var(--red); line-height: 1; }
+.lp-impact-item span { display: block; font-size: 11px; color: var(--muted); line-height: 1.4; margin-top: 6px; }
+
+/* Layout introdução */
+.lp-intro-layout { display: grid; grid-template-columns: 1fr 320px; gap: 60px; align-items: start; }
+.lp-visual-panel {
+  background: #0b1720; border-radius: 20px; padding: 32px 24px; border: 1px solid rgba(255,255,255,.08);
+  display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center;
+}
+.lp-service-icon-large {
+  width: 80px; height: 80px; border-radius: 20px; display: grid; place-items: center; margin-bottom: 4px;
+}
+.lp-service-icon-large svg { width: 36px; height: 36px; }
+.lp-visual-label { font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: rgba(255,255,255,.4); }
+.lp-visual-tagline { font-size: 15px; font-weight: 700; color: #fff; line-height: 1.35; max-width: 240px; }
+.lp-visual-cta { margin-top: 8px; background: transparent !important; font-size: 11px; min-height: 40px; }
+
+/* Seção de benefícios */
+.lp-benefits-section { background: var(--soft); }
+.lp-benefit-card { border-top: 3px solid var(--red); }
+.lp-benefit-card .number { display: block; font-size: 10px; color: var(--red); font-weight: 900; letter-spacing: .14em; margin-bottom: 24px; }
+
+/* Seção de capacidades */
+.lp-capabilities-section { background: #fff; }
+.lp-cap-card { position: relative; overflow: hidden; }
+.lp-cap-num {
+  display: inline-block; width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center;
+  font-size: 11px; font-weight: 900; letter-spacing: .08em; margin-bottom: 16px;
+}
+
+/* Deliverables enriquecidos */
+.lp-deliverable { display: flex; align-items: flex-start; gap: 14px; }
+.lp-deliverable-num {
+  flex: none; width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2);
+  display: grid; place-items: center; font-size: 10px; font-weight: 800; color: var(--gold);
+  background: rgba(244,173,27,.08);
+}
+
+/* Por que UNIDAX */
+.lp-why { background: var(--soft); }
+.lp-why-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+.lp-why-points { display: grid; gap: 14px; }
+.lp-why-point { display: flex; gap: 14px; align-items: flex-start; }
+.lp-why-icon { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; flex: none; margin-top: 2px; }
+.lp-why-icon svg { width: 16px; height: 16px; }
+.lp-why-point b { display: block; font-size: 13px; margin-bottom: 3px; }
+.lp-why-point p { font-size: 12px; margin: 0; color: var(--muted); }
+
+/* Responsividade landing pages */
+@media (max-width: 1020px) {
+  .lp-impact-grid { grid-template-columns: repeat(2, 1fr); }
+  .lp-intro-layout { grid-template-columns: 1fr; }
+  .lp-intro-visual { display: none; }
+  .lp-why-layout { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 700px) {
+  .lp-impact-grid { grid-template-columns: 1fr 1fr; border-left: 0; background: var(--line); gap: 1px; }
+  .lp-impact-item { background: var(--soft); padding: 16px 10px; }
+  .lp-benefit-card { padding: 20px; }
 }

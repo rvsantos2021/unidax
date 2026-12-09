@@ -32,7 +32,7 @@ export const methodology = [
 export const ecosystem = ["OpenAI", "Azure AI", "Microsoft Copilot", "Anthropic", "Google", "AWS", "Modelos Open Source", "Agentes de IA", "RAG & integrações"];
 
 export const enterpriseServices = [
-  ["ERP & Dynamics", "Implementação, evolução, integração e sustentação."],
+  ["Consultoria ERP & Dynamics 365", "Implementação, evolução, integração e sustentação."],
   ["Desenvolvimento de sistemas", "Soluções personalizadas para necessidades específicas."],
   ["Data & Analytics", "Dados transformados em informação para decisões melhores."],
   ["Power Platform", "Automação, aplicações e produtividade empresarial."],

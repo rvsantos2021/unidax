@@ -35,7 +35,7 @@ return <main><PageHero eyebrow="A UNIDAX" title="Experiência empresarial para u
           <Reveal delay={100}>
             <div className="historia-card">
               <div className="eyebrow">Nossa história</div>
-              <p>A UNIDAX nasceu há mais de 35 anos com foco em tecnologia para empresas. Ao longo desse tempo, acumulamos profundo conhecimento em Microsoft Dynamics e ERPs corporativos, entregando projetos em todo o Brasil e em mercados internacionais. Não somos uma empresa de tendências: somos especialistas em transformar operações reais em sistemas que funcionam — e que continuam funcionando.</p>
+              <p>A UNIDAX nasceu com foco em consultoria e tecnologia para empresas. Com mais de 35 anos de experiência, ao longo desse tempo, acumulamos profundo conhecimento em Microsoft Dynamics e ERPs corporativos, entregando projetos em todo o Brasil e em mercados internacionais. Não somos uma empresa de tendências: somos especialistas em transformar operações reais em sistemas que funcionam — e que continuam funcionando.</p>
             </div>
           </Reveal>
         </div>
