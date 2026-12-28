@@ -56,7 +56,7 @@ export default async function Home() {
   ]);
 
   return (
-    <main>
+    <main id="main-content">
       {/* ── Hero ── */}
       <section className="hero">
         <HeroCarousel images={heroImages} />
@@ -327,6 +327,14 @@ export default async function Home() {
               <div className="label lab5"><FlowIcon     style={{ width: 18, height: 18, color: "var(--red)" }} /> Processos</div>
               <div className="label lab6"><ShieldIcon   style={{ width: 18, height: 18, color: "var(--red)" }} /> Sistemas</div>
             </div>
+            <ul className="diagram-mobile">
+              <li><b>IA</b> Modelos e agentes</li>
+              <li><b>ERP</b> Dynamics 365 e integrações</li>
+              <li><b>Dados</b> Informação e contexto</li>
+              <li><b>Pessoas</b> Adoção e experiência</li>
+              <li><b>Processos</b> Automação e eficiência</li>
+              <li><b>Sistemas</b> ERP e integrações</li>
+            </ul>
           </Reveal>
           <Reveal delay={200}>
             <div className="integration-services">
@@ -425,47 +433,7 @@ export default async function Home() {
         </div>
       </section>}
 
-      {/* ── Insights — com ilustrações visuais ── */}
-      <section className="section">
-        <div className="container">
-          <Reveal>
-            <SectionHead
-              eyebrow="UNIDAX Insights"
-              title="Conhecimento para transformar negócios."
-              text="Conteúdo prático para líderes que precisam tomar decisões melhores sobre tecnologia, dados e inteligência artificial."
-              linkLabel="Ver todos os insights"
-              linkHref="/insights"
-            />
-          </Reveal>
-          <div className="insight-grid">
-            {insights.map((item, i) => {
-              const Icon = tagIcon[item.tag] ?? <SparkIcon />;
-              return (
-                <Reveal key={item.title} delay={i * 70}>
-                  <article className="article">
-                    {/* Arte com glow colorido por tag + ícone central */}
-                    <div className={tagClass(item.tag)}>
-                      <div className="article-art-glow" />
-                      <div className="article-art-icon">{Icon}</div>
-                      <span className="article-art-tag">{item.tag}</span>
-                    </div>
-                    <div className="article-body">
-                      <span className="tag">{item.tag}</span>
-                      <h3>
-                        <Link href={`/insights/${item.slug}`}>{item.title}</Link>
-                      </h3>
-                      <p>{item.meta}</p>
-                      <Link className="link" href={`/insights/${item.slug}`}>
-                        Ler insight <ArrowIcon />
-                      </Link>
-                    </div>
-                  </article>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      {/* Insights ocultos temporariamente */}
 
       <CtaSection
         title="Qual desafio sua empresa precisa resolver?"

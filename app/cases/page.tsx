@@ -3,14 +3,15 @@ import { ArrowIcon } from "@/components/icons";
 import { DarkPanel } from "@/components/dark-panel";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
-import { clients } from "@/lib/content";
+import { clients, site } from "@/lib/content";
 import { getCasesCMS } from "@/lib/cms";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 
 export const metadata = { title: "Cases", description: "Experiência da UNIDAX em projetos de tecnologia, dados, integração e transformação." };
 
 export default async function Cases() {
   const publishedCases = await getCasesCMS();
-  return <main>
+  return <main id="main-content">
     <PageHero eyebrow="Cases" title="Experiência aplicada a desafios reais." text="A UNIDAX trabalha em parceria com organizações de diferentes contextos. Nesta primeira versão pública, apresentamos somente informações que podem ser divulgadas sem inventar resultados." />
     <section className="section"><div className="container">
       <Reveal><div className="eyebrow">Projetos</div><h2>Cases e experiências da UNIDAX.</h2>
@@ -32,5 +33,6 @@ export default async function Cases() {
       <p className="content-intro">Se você tem um desafio de eficiência, integração, dados ou IA, podemos começar pelo diagnóstico e construir o caminho de implementação.</p>
       <Link className="btn btn-primary" href="/contato">Iniciar conversa <ArrowIcon /></Link>
     </DarkPanel>
+    <BreadcrumbJsonLd items={[{ name: "Início", url: site.url }, { name: "Cases", url: `${site.url}/cases` }]} />
   </main>;
 }

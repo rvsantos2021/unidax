@@ -1,0 +1,918 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Elevar `.problem p`, `.legacy-card p`, `.ia-4q-card p`, `.ia-frontier-card p`, `.detail-card p` de 12–13px para `font-size: 14px`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838913146
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838945640
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839014092
+      }
+    ],
+    "1.2 Elevar `.contact-form label` de `11px` para `font-size: 13px`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838913424
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838948521
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839016978
+      }
+    ],
+    "1.3 Elevar `.eyebrow` de `10px` para `font-size: 11px`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838913936
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838951425
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839019965
+      }
+    ],
+    "1.4 Atualizar cor `.muted` de `#64717b` para `#5a6670` (contraste 4.6:1 em fundo branco)": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838915109
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838954413
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839023499
+      }
+    ],
+    "1.5 Adicionar regra `h2` com `font-size: clamp(32px, 4vw, 48px)` no breakpoint `700px–1020px`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838916288
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838958031
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839026946
+      }
+    ],
+    "1.6 Executar `npm run typecheck && npm run lint && npm run build` e confirmar sucesso": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838917016
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839030596
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839543566
+      }
+    ],
+    "2.1 Adicionar header `X-DNS-Prefetch-Control: on`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838917652
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839547806
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839612452
+      }
+    ],
+    "2.2 Adicionar header `Cross-Origin-Opener-Policy: same-origin`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838918236
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839550594
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839615375
+      }
+    ],
+    "2.3 Atualizar `Permissions-Policy` para incluir `interest-cohort=()`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838918573
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839553352
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839617974
+      }
+    ],
+    "2.4 Atualizar `Strict-Transport-Security` para `max-age=63072000; includeSubDomains; preload`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838919402
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839556142
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839620747
+      }
+    ],
+    "2.5 Adicionar header `Content-Security-Policy-Report-Only` com diretivas para `self`, Google Fonts, GTM e GA4": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838919742
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839558891
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839623871
+      }
+    ],
+    "2.6 Adicionar regra `Cache-Control: public, max-age=31536000, immutable` para `source: \"/assets/(.*)\"`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838920646
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839561877
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839627525
+      }
+    ],
+    "2.7 Executar `npm run build` e confirmar sucesso": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838921010
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839942156
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844811396
+      }
+    ],
+    "3.1 Adicionar `<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossOrigin=\"anonymous\" />` no `<head>` do `RootLayout` em `app/layout.tsx`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838921796
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839565094
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839630556
+      }
+    ],
+    "3.2 Atualizar `components/hero-carousel.tsx`: definir `priority={i === 0}` e `loading={i === 0 ? \"eager\" : \"lazy\"}` para cada slide": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838922100
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839568279
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839935459
+      }
+    ],
+    "3.3 Auditar `components/icons.tsx` e adicionar `width` e `height` explícitos em todos os `<svg>` que não os declaram": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838922468
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839571282
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839938865
+      }
+    ],
+    "3.4 Executar `npm run typecheck && npm run lint && npm run build`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838922839
+      },
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839944781
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844718846
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844817935
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844914189
+      }
+    ],
+    "4.1 Substituir `repeat(5,1fr)` do `.steps` por `repeat(2,1fr)` no breakpoint `max-width: 1020px` e remover conector `::after` nesse breakpoint": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838923400
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844928018
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845352669
+      }
+    ],
+    "4.2 No breakpoint `max-width: 700px`, remover `transform: scale(0.78)` e `margin-bottom: -80px` do `.hero-visual`; aplicar `height: 280px; overflow: hidden; transform: none; margin-bottom: 0`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838923676
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845356412
+      }
+    ],
+    "4.3 No breakpoint `max-width: 700px`, adicionar `.diagram { display: none }` e criar `.diagram-mobile { display: grid; gap: 10px }` em `globals.css`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838924057
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845359528
+      }
+    ],
+    "4.4 Adicionar elemento `.diagram-mobile` em `app/page.tsx` na seção de Integração com os mesmos labels do `.diagram`, visível apenas em mobile via CSS": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838924449
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845363113
+      }
+    ],
+    "4.5 Corrigir `.footer-grid` no breakpoint `700–1020px`: substituir regra frágil por `grid-template-columns: 1fr 1fr; gap: 32px`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838925298
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845366718
+      }
+    ],
+    "4.6 Validar ausência de scroll horizontal em 320px e corrigir overflows detectados": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838925858
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845370161
+      }
+    ],
+    "4.7 Executar `npm run typecheck && npm run lint && npm run build`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838926381
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845396337
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458081685
+      }
+    ],
+    "5.1 Adicionar CSS `.skip-link` em `globals.css` e inserir `<a href=\"#main-content\" className=\"skip-link\">Pular para o conteúdo principal</a>` como primeiro filho do `<body>` em `app/layout.tsx`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838926862
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844941045
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845373789
+      }
+    ],
+    "5.2 Adicionar `id=\"main-content\"` ao `<main>` nas páginas: `app/page.tsx`, `app/empresa/page.tsx`, `app/contato/page.tsx`, `app/ia/page.tsx`, `app/servicos/page.tsx`, `app/cases/page.tsx`, `app/insights/page.tsx`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838927315
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845377047
+      }
+    ],
+    "5.3 Atualizar `components/site-header.tsx`: adicionar `toggleRef`, ao fechar o menu chamar `toggleRef.current?.focus()`, implementar focus trap (Tab/Shift+Tab dentro do `<nav>` enquanto `open === true`)": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838927986
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845380945
+      }
+    ],
+    "5.4 Atualizar `components/site-header.tsx`: importar `usePathname`, adicionar `aria-current=\"page\"` ao link ativo e CSS diferenciado em `globals.css`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838928407
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845384472
+      }
+    ],
+    "5.5 Atualizar `components/contact-form.tsx`: adicionar `id` e `htmlFor` explícitos em todos os campos, adicionar `id=\"form-error-message\"` e `role=\"alert\"` na mensagem de erro": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838928990
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845388052
+      }
+    ],
+    "5.6 Auditar `components/icons.tsx`: adicionar `aria-hidden=\"true\"` em todos os ícones SVG decorativos": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838929428
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845391046
+      }
+    ],
+    "5.7 Executar `npm run typecheck && npm run lint && npm run build`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838929874
+      },
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796845399455
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458087072
+      }
+    ],
+    "6.1 Adicionar CSS `.mobile-cta-bar` em `globals.css`: `position: fixed; bottom: 0` visível apenas em `max-width: 700px`; oculto com `body.menu-open`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838930236
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458099920
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458249213
+      }
+    ],
+    "6.2 Inserir `<div className=\"mobile-cta-bar\">` com link para `/contato` em `app/layout.tsx` antes do `<Footer>`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838930725
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458252699
+      }
+    ],
+    "6.3 Criar `components/breadcrumb.tsx` como Server Component com `BreadcrumbItem { label: string; href?: string }` e renderização `<nav aria-label=\"Trilha de navegação\"><ol>` com `aria-current=\"page\"` no último item": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838931010
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458255706
+      }
+    ],
+    "6.4 Adicionar CSS `.breadcrumb` em `globals.css`: `font-size: 12px`, separador `/` via `li + li::before`, cores com `var(--muted)` e `var(--text)`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838931255
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458258790
+      }
+    ],
+    "6.5 Executar `npm run typecheck && npm run lint && npm run build`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838931493
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458261539
+      }
+    ],
+    "7.1 `app/empresa/page.tsx`: adicionar `alternates.canonical`, `description` e `<BreadcrumbJsonLd>` com crumbs `Início → A UNIDAX`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838931735
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458290553
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458716528
+      }
+    ],
+    "7.2 `app/contato/page.tsx`: adicionar `alternates.canonical`, `description` e `<BreadcrumbJsonLd>` com crumbs `Início → Contato`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838931970
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458719711
+      }
+    ],
+    "7.3 `app/obrigado/page.tsx`: adicionar `robots: { index: false, follow: false }` em `metadata`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838932153
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458720102
+      }
+    ],
+    "7.4 `app/privacidade/page.tsx`: adicionar `alternates.canonical` e `description` em `metadata`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838932376
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458720723
+      }
+    ],
+    "7.5 `app/ia/page.tsx`: inserir `<BreadcrumbJsonLd>` com crumbs `Início → IA & Transformação`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838932603
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458723888
+      }
+    ],
+    "7.6 `app/servicos/page.tsx`: inserir `<BreadcrumbJsonLd>` com crumbs `Início → Serviços`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838932825
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458724388
+      }
+    ],
+    "7.7 `app/cases/page.tsx`: inserir `<BreadcrumbJsonLd>` com crumbs `Início → Cases`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838933114
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458724875
+      }
+    ],
+    "7.8 `app/cases/[slug]/page.tsx`: inserir `<BreadcrumbJsonLd>` com crumbs `Início → Cases → {title}`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838933346
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458725346
+      }
+    ],
+    "7.9 `app/insights/page.tsx`: inserir `<BreadcrumbJsonLd>` com crumbs `Início → Insights`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838933581
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458728331
+      }
+    ],
+    "7.10 `app/insights/[slug]/page.tsx`: inserir `<BreadcrumbJsonLd>` e completar JSON-LD Article com `image` e `dateModified`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838933887
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458729019
+      }
+    ],
+    "7.11 Adicionar export `ServiceJsonLd` em `components/seo/json-ld.tsx` com props `{ name, description, url }`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838934355
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458730818
+      }
+    ],
+    "7.12 Atualizar `app/sitemap.ts`: ajustar `priority` de `/contato` para `0.9`, landing pages IA para `0.85`, `/cases/[slug]` para `0.6`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838934787
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458732535
+      }
+    ],
+    "7.13 Executar `npm run typecheck && npm run lint && npm run build && npm run check:routes`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838935172
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458912079
+      }
+    ],
+    "8.1 Criar `components/reading-progress.tsx` como Client Component com `useState` + `useEffect` scroll passivo, cálculo `Math.min(Math.max(...), 1) * 100`, renderizando `<div className=\"reading-progress\" aria-hidden=\"true\" />`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838935595
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458303458
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458736806
+      }
+    ],
+    "8.2 Adicionar CSS `.reading-progress` em `globals.css`: `position: fixed; top: 0; left: 0; height: 3px; background: var(--red); z-index: 200; transition: width 0.1s linear`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838936146
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458738148
+      }
+    ],
+    "8.3 Importar e renderizar `<ReadingProgress>` em `app/insights/[slug]/page.tsx`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838936585
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458738399
+      }
+    ],
+    "8.4 Implementar bloco de artigos relacionados em `app/insights/[slug]/page.tsx`: filtrar por `tag === item.tag && slug !== item.slug`, slice de 3, renderizar como `insight-grid` antes do `CtaSection`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838937134
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458739774
+      }
+    ],
+    "8.5 Adicionar bloco \"Próximo case\" em `app/cases/[slug]/page.tsx`: encontrar índice do case atual e retornar o próximo (circular); renderizar link antes do `CtaSection`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838937828
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458743413
+      }
+    ],
+    "8.6 Usar `<Breadcrumb>` (do Wave 6) em `app/insights/[slug]/page.tsx` e `app/cases/[slug]/page.tsx`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838938166
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458744094
+      }
+    ],
+    "8.7 Executar `npm run typecheck && npm run lint && npm run build && npm run check:routes`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838938657
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458916918
+      }
+    ],
+    "9.1 Executar sequência completa `npm ci && npm run check:routes && npm run typecheck && npm run lint && npm run build` sem erros": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838939002
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458920204
+      }
+    ],
+    "9.2 Verificar ausência de scroll horizontal em viewports 320px, 375px e 768px usando DevTools": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838939515
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458923943
+      }
+    ],
+    "9.3 Navegar por teclado verificando: skip-link funcional, foco retornando ao toggle, `aria-current` no link ativo, focus trap no menu mobile": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838939866
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458924752
+      }
+    ],
+    "9.4 Validar JSON-LD de BreadcrumbList, Article e Service usando Google Rich Results Test em pelo menos uma URL de cada tipo": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796838940185
+      },
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458925210
+      }
+    ],
+    "1. Ajustar tipografia e contraste em `app/globals.css`": [
+      {
+        "executionId": "9f18b703-5573-4639-8f3e-7e093ce6c59b",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796839544643
+      }
+    ],
+    "2. Atualizar `next.config.ts` com novos headers HTTP e cache": [
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844811751
+      }
+    ],
+    "3. Otimizar recursos acima do fold": [
+      {
+        "executionId": "68bee6c1-656a-41fc-a353-8fa7523cef60",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1796844914649
+      }
+    ],
+    "4. Corrigir layouts problemáticos em viewports pequenas": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458082739
+      }
+    ],
+    "5. Implementar melhorias de acessibilidade em componentes existentes": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458087448
+      }
+    ],
+    "6. Adicionar barra de CTA fixa para mobile e componente de breadcrumb visual": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458261847
+      }
+    ],
+    "7. Adicionar canonical, meta description e JSON-LD nas páginas sem cobertura": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458912515
+      }
+    ],
+    "8. Enriquecer a experiência de leitura de Insights e Cases": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458917318
+      }
+    ],
+    "9. Verificação final e smoke tests": [
+      {
+        "executionId": "0630ca6f-dbe7-46d6-8847-45578a59face",
+        "chatSessionId": "sess_86e609f2-e192-4883-8460-d77fc1180f2c",
+        "timestamp": 1798458925520
+      }
+    ]
+  }
+}

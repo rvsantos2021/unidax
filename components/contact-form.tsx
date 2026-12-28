@@ -54,22 +54,61 @@ export function ContactForm() {
     }
   }
 
-  return <form className="contact-form" onSubmit={submit}>
-    <input className="honeypot" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-    <div className="form-grid">
-      <label>Nome<input required name="name" autoComplete="name" placeholder="Seu nome" /></label>
-      <label>Empresa<input required name="company" autoComplete="organization" placeholder="Sua empresa" /></label>
-    </div>
-    <div className="form-grid">
-      <label>E-mail<input required type="email" name="email" autoComplete="email" placeholder="voce@empresa.com.br" /></label>
-      <label>Telefone<input name="phone" autoComplete="tel" placeholder="(00) 00000-0000" /></label>
-    </div>
-    <label>Interesse principal<input name="interest" value={interest} maxLength={MAX_INTEREST_LENGTH} onChange={(event) => setInterest(event.target.value)} placeholder="Ex.: agentes de IA, dados, sistemas" /></label>
-    <label>Como podemos ajudar?<textarea required name="message" rows={6} placeholder="Conte brevemente o desafio ou oportunidade que você quer discutir." /></label>
-    <label className="consent"><input required type="checkbox" name="consent" value="yes" /> <span>Concordo em ser contatado pela UNIDAX sobre esta solicitação.</span></label>
-    <button className="btn btn-primary" disabled={status === "loading"}>{status === "loading" ? "Enviando…" : "Enviar mensagem"}</button>
-    <p className={`form-message ${status}`} role={status === "error" ? "alert" : undefined} aria-live="polite">{message}</p>
-  </form>;
+  return (
+    <form className="contact-form" onSubmit={submit}>
+      <input className="honeypot" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <div className="form-grid">
+        <label htmlFor="field-name">
+          Nome
+          <input id="field-name" required name="name" autoComplete="name" placeholder="Seu nome" />
+        </label>
+        <label htmlFor="field-company">
+          Empresa
+          <input id="field-company" required name="company" autoComplete="organization" placeholder="Sua empresa" />
+        </label>
+      </div>
+      <div className="form-grid">
+        <label htmlFor="field-email">
+          E-mail
+          <input id="field-email" required type="email" name="email" autoComplete="email" placeholder="voce@empresa.com.br" />
+        </label>
+        <label htmlFor="field-phone">
+          Telefone
+          <input id="field-phone" name="phone" autoComplete="tel" placeholder="(00) 00000-0000" />
+        </label>
+      </div>
+      <label htmlFor="field-interest">
+        Interesse principal
+        <input
+          id="field-interest"
+          name="interest"
+          value={interest}
+          maxLength={MAX_INTEREST_LENGTH}
+          onChange={(event) => setInterest(event.target.value)}
+          placeholder="Ex.: agentes de IA, dados, sistemas"
+        />
+      </label>
+      <label htmlFor="field-message">
+        Como podemos ajudar?
+        <textarea id="field-message" required name="message" rows={6} placeholder="Conte brevemente o desafio ou oportunidade que você quer discutir." />
+      </label>
+      <label className="consent" htmlFor="field-consent">
+        <input id="field-consent" required type="checkbox" name="consent" value="yes" />
+        <span>Concordo em ser contatado pela UNIDAX sobre esta solicitação.</span>
+      </label>
+      <button className="btn btn-primary" disabled={status === "loading"}>
+        {status === "loading" ? "Enviando…" : "Enviar mensagem"}
+      </button>
+      <p
+        id="form-error-message"
+        className={`form-message ${status}`}
+        role="alert"
+        aria-live="polite"
+      >
+        {message}
+      </p>
+    </form>
+  );
 }
 
 declare global { interface Window { dataLayer?: Array<Record<string, unknown>>; } }

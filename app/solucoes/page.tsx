@@ -177,6 +177,7 @@ export default async function SolucoesPage() {
         eyebrow="Soluções"
         title="Do problema ao resultado. Sem atalhos."
         text="Uma solução UNIDAX combina estratégia, dados, sistemas e IA para resolver um desafio específico de negócio — do diagnóstico ao deploy, com resultado mensurável."
+        image="/assets/img/solucoes-hero.webp"
       />
 
       {/* ── Proposta de valor + visual ── */}

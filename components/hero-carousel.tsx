@@ -52,7 +52,8 @@ export function HeroCarousel({ images }: HeroCarouselProps) {
             alt={image.alt}
             fill
             sizes="(max-width: 700px) 100vw, 100vw"
-            priority={image.priority === true}
+            priority={i === 0}
+            loading={i === 0 ? "eager" : "lazy"}
             style={{ objectFit: "cover" }}
           />
         </div>

@@ -19,8 +19,9 @@ import { Reveal } from "@/components/reveal";
 import { DarkPanel } from "@/components/dark-panel";
 import { CtaSection } from "@/components/cta-section";
 import { SectionHead } from "@/components/section-head";
-import { enterpriseServices, stats } from "@/lib/content";
+import { enterpriseServices, stats, site } from "@/lib/content";
 import { enterpriseLandingPages } from "@/lib/seo-content";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
   title: "Serviços | UNIDAX",
@@ -340,12 +341,13 @@ function IntegrationDiagramSVG() {
 
 export default function ServicosPage() {
   return (
-    <main>
+    <main id="main-content">
       {/* ── Hero ── */}
       <PageHero
         eyebrow="Serviços"
         title="A tecnologia que sustenta a transformação."
         text="Além de IA, a UNIDAX entrega a base tecnológica necessária para integrar sistemas, dados, processos e pessoas — com mais de 35 anos de experiência em empresas brasileiras."
+        image="/assets/img/servicos-hero.webp"
       />
 
       {/* ── Impacto em números ── */}
@@ -568,6 +570,7 @@ export default function ServicosPage() {
         text="Podemos começar por IA, dados, sistemas, processos ou integração. Sem template e sem promessa vaga."
         label="Conversar com um especialista"
       />
+      <BreadcrumbJsonLd items={[{ name: "Início", url: site.url }, { name: "Serviços", url: `${site.url}/servicos` }]} />
     </main>
   );
 }

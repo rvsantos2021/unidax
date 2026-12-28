@@ -7,8 +7,9 @@ import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { CtaSection } from "@/components/cta-section";
 import { DarkPanel } from "@/components/dark-panel";
-import { aiServices, ecosystem, methodology } from "@/lib/content";
+import { aiServices, ecosystem, methodology, site } from "@/lib/content";
 import { aiLandingPages } from "@/lib/seo-content";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 
 export const metadata = {
   title: "IA & Transformação | UNIDAX",
@@ -205,13 +206,14 @@ function MetricBarsSVG() {
 
 export default function IaPage() {
   return (
-    <main>
+    <main id="main-content">
 
       {/* ── Hero ── */}
       <PageHero
         eyebrow="IA & Transformação"
         title="Sua empresa pode ser uma Frontier Firm."
         text="A UNIDAX transforma negócios com Inteligência Artificial — da estratégia AI First ao deploy em produção. Não vendemos tecnologia: construímos a solução para o seu desafio."
+        image="/assets/img/ia-hero.webp"
       />
 
       {/* ── Impacto em números ── */}
@@ -557,6 +559,7 @@ export default function IaPage() {
         label="Falar com a UNIDAX"
       />
 
+      <BreadcrumbJsonLd items={[{ name: "Início", url: site.url }, { name: "IA & Transformação", url: `${site.url}/ia` }]} />
     </main>
   );
 }

@@ -23,10 +23,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${site.url}/cases/${item.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly",
-    priority: 0.5,
+    priority: 0.6,
   }));
   const landingUrls: MetadataRoute.Sitemap = [
-    ...aiLandingPages.map((item) => ({ url: `${site.url}/ia/${item.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...aiLandingPages.map((item) => ({ url: `${site.url}/ia/${item.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.85 })),
     ...enterpriseLandingPages.map((item) => ({ url: `${site.url}/servicos/${item.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.7 })),
   ];
   return [...base, ...landingUrls, ...articleUrls, ...caseUrls];

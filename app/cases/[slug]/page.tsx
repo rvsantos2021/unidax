@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { site } from "@/lib/content";
 import { getCasesCMS, getCaseCMS } from "@/lib/cms";
 import { OG_IMAGE_PATH } from "@/lib/metadata";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
+import { Breadcrumb } from "@/components/breadcrumb";
 
 export async function generateStaticParams() {
   const publishedCases = await getCasesCMS();
@@ -31,8 +33,12 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const item = await getCaseCMS(slug);
   if (!item) notFound();
+  const allCases = await getCasesCMS();
+  const currentIndex = allCases.findIndex(c => c.slug === item.slug);
+  const nextCase = allCases[(currentIndex + 1) % allCases.length];
   return <main>
     <section className="page-hero"><div className="container">
+      <Breadcrumb items={[{ label: "Início", href: "/" }, { label: "Cases", href: "/cases" }, { label: item.client }]} />
       <div className="eyebrow light">Case · {item.category}</div>
       <h1>{item.client}: {item.title}</h1><p>{item.summary}</p>
     </div></section>
@@ -41,6 +47,15 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       <p className="content-intro">A UNIDAX só publica indicadores, resultados e informações técnicas após validação e autorização do cliente. O conteúdo detalhado deste case será disponibilizado quando estiver aprovado para divulgação.</p>
       <div className="placeholder">Desafio · contexto · solução · arquitetura · indicadores · resultados autorizados</div>
       <Link className="link" href="/cases">← Voltar para Cases</Link>
+      {nextCase && nextCase.slug !== item.slug && (
+        <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--line)" }}>
+          <span className="eyebrow">Próximo case</span>
+          <a href={`/cases/${nextCase.slug}`} className="link" style={{ marginTop: 8, display: "inline-flex" }}>
+            {nextCase.client}: {nextCase.title} →
+          </a>
+        </div>
+      )}
     </div></section>
+    <BreadcrumbJsonLd items={[{ name: "Início", url: site.url }, { name: "Cases", url: `${site.url}/cases` }, { name: item.client, url: `${site.url}/cases/${item.slug}` }]} />
   </main>;
 }

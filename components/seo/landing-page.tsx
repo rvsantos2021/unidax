@@ -35,6 +35,18 @@ const slugIcons: Record<string, React.ReactNode> = {
   "agentes-de-ia-para-empresas": <CloudIcon />,
 };
 
+const slugHeroImages: Record<string, string> = {
+  "desenvolvimento-de-sistemas-de-ia": "/assets/img/ia-hero.webp",
+  "consultoria-estrategica-em-ia":     "/assets/img/ia-hero.webp",
+  "agentes-de-ia-para-empresas":       "/assets/img/ia-hero.webp",
+  "erp-dynamics":                      "/assets/img/servicos-hero.webp",
+  "desenvolvimento-de-sistemas":       "/assets/img/servicos-hero.webp",
+  "data-analytics":                    "/assets/img/servicos-hero.webp",
+  "power-platform":                    "/assets/img/servicos-hero.webp",
+  "outsourcing-squads":                "/assets/img/servicos-hero.webp",
+  "suporte-sustentacao":               "/assets/img/servicos-hero.webp",
+};
+
 const slugColors: Record<string, string> = {
   "erp-dynamics": "#5b6ef0",
   "desenvolvimento-de-sistemas": "#dc2747",
@@ -116,6 +128,7 @@ export function LandingPage({ item, kind }: { item: LandingContent; kind: "ia" |
   const icon = slugIcons[item.slug];
   const color = slugColors[item.slug] ?? "#dc2747";
   const metrics = slugMetrics[item.slug];
+  const heroImage = slugHeroImages[item.slug];
 
   return (
     <main>
@@ -128,7 +141,7 @@ export function LandingPage({ item, kind }: { item: LandingContent; kind: "ia" |
       />
 
       {/* ── Hero ── */}
-      <PageHero eyebrow={item.eyebrow} title={item.h1} text={item.description} />
+      <PageHero eyebrow={item.eyebrow} title={item.h1} text={item.description} image={heroImage} />
 
       {/* ── Métricas de impacto (quando disponíveis) ── */}
       {metrics && (
