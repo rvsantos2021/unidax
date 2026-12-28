@@ -5,12 +5,29 @@ import { useRouter } from "next/navigation";
 
 const MAX_INTEREST_LENGTH = 160;
 
+/** Aplica máscara (XX) XXXXX-XXXX ou (XX) XXXX-XXXX conforme o número digitado. */
+function maskPhone(value: string): string {
+  const digits = value.replace(/\D/g, "").slice(0, 11);
+  if (digits.length <= 10) {
+    // Fixo: (XX) XXXX-XXXX
+    return digits
+      .replace(/^(\d{0,2})/, "($1")
+      .replace(/^(\(\d{2})(\d{0,4})/, "$1) $2")
+      .replace(/^(\(\d{2}\) \d{4})(\d{1,4})/, "$1-$2");
+  }
+  // Celular: (XX) XXXXX-XXXX
+  return digits
+    .replace(/^(\d{2})/, "($1) ")
+    .replace(/^(\(\d{2}\) \d{5})(\d{1,4})/, "$1-$2");
+}
+
 export function ContactForm() {
   const router = useRouter();
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
   const [message, setMessage] = useState("");
   const [attribution, setAttribution] = useState<Record<string, string>>({});
   const [interest, setInterest] = useState("");
+  const [phone, setPhone] = useState("");
 
   useEffect(() => {
     const url = new URL(window.location.href);
@@ -74,7 +91,16 @@ export function ContactForm() {
         </label>
         <label htmlFor="field-phone">
           Telefone
-          <input id="field-phone" name="phone" autoComplete="tel" placeholder="(00) 00000-0000" />
+          <input
+            id="field-phone"
+            name="phone"
+            type="tel"
+            inputMode="numeric"
+            autoComplete="tel"
+            placeholder="(00) 00000-0000"
+            value={phone}
+            onChange={(e) => setPhone(maskPhone(e.target.value))}
+          />
         </label>
       </div>
       <label htmlFor="field-interest">
