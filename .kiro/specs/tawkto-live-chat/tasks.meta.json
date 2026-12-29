@@ -1,0 +1,148 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Adicionar variáveis de ambiente ao `.env.local`": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514359758
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514369612
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514511980
+      }
+    ],
+    "2.1 Verificar comportamento de guarda (interruptor desabilitado)": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514360254
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514522847
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514597526
+      }
+    ],
+    "2.2 Verificar comportamento de guarda (credencial ausente)": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514360829
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514572399
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514600234
+      }
+    ],
+    "2.3 Verificar comportamento de guarda (consentimento recusado/ausente)": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514361555
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514584998
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514602916
+      }
+    ],
+    "3. Montar `LiveChat` no layout global": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514361676
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514607920
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514705686
+      }
+    ],
+    "4. Atualizar textos do `AnalyticsBanner`": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514361794
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514639165
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514707945
+      }
+    ],
+    "5. Atualizar a política de privacidade": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514361961
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514655016
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514710163
+      }
+    ],
+    "6. Verificação final pré-deploy": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514362088
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514717813
+      },
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514808122
+      }
+    ],
+    "2. Criar o componente `LiveChat`": [
+      {
+        "executionId": "fa9fa938-d184-43c7-9c67-d90772969654",
+        "chatSessionId": "sess_df272f20-22dc-4ad1-b3bd-1631e33852d1",
+        "timestamp": 1798514603060
+      }
+    ]
+  }
+}

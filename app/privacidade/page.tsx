@@ -78,6 +78,18 @@ export default function Privacidade() {
               nos termos da política de privacidade do Google Analytics.
             </p>
 
+            <h3 style={{ marginTop: 32, fontSize: 18 }}>Chat ao vivo (tawk.to)</h3>
+            <p>
+              O widget de chat ao vivo do tawk.to é carregado <strong>somente após consentimento explícito</strong>
+              do usuário. Caso você recuse ou não interaja com o banner de privacidade, nenhum script
+              do tawk.to é executado.
+            </p>
+            <p>
+              Quando habilitado, o tawk.to pode coletar o conteúdo das mensagens trocadas no chat,
+              endereço IP, dados de comportamento de navegação na página e informações do dispositivo.
+              Os dados são processados pelo tawk.to conforme sua política de privacidade.
+            </p>
+
             <h3 style={{ marginTop: 32, fontSize: 18 }}>Dados técnicos de acesso</h3>
             <p>
               Os servidores podem registrar automaticamente informações técnicas como endereço IP,
@@ -153,6 +165,15 @@ export default function Privacidade() {
               <li>
                 <strong style={{ color: "var(--text)" }}>Google Analytics 4</strong> — somente quando o usuário concede
                 consentimento. Dados anonimizados de navegação são processados pelo Google LLC.
+              </li>
+              <li>
+                <strong style={{ color: "var(--text)" }}>tawk.to</strong> — plataforma de chat ao vivo utilizada para
+                atendimento em tempo real aos visitantes do site. Ativada somente após consentimento
+                explícito do usuário. Base legal: consentimento (art. 7º, I da LGPD). Dados processados
+                conforme a{" "}
+                <a href="https://www.tawk.to/privacy-policy/" target="_blank" rel="noopener noreferrer">
+                  Política de Privacidade do tawk.to
+                </a>.
               </li>
               <li>
                 <strong style={{ color: "var(--text)" }}>CRM interno</strong> — quando configurado, os dados do formulário
@@ -238,7 +259,7 @@ export default function Privacidade() {
             <h2 style={{ marginTop: 56 }}>Gerenciando suas preferências de cookies.</h2>
             <p>
               Na sua primeira visita ao site, exibimos um banner de privacidade com as opções
-              "Aceitar métricas" e "Recusar". Sua escolha é registrada no <code>localStorage</code>{" "}
+              &ldquo;Aceitar&rdquo; e &ldquo;Recusar&rdquo;. Sua escolha é registrada no <code>localStorage</code>{" "}
               do seu navegador com a chave <code>unidax-analytics-consent</code>.
             </p>
             <p>
@@ -257,7 +278,7 @@ export default function Privacidade() {
           <Reveal>
             <h2 style={{ marginTop: 56 }}>Transferência internacional de dados.</h2>
             <p>
-              Os serviços de terceiros utilizados (Resend e Google Analytics) processam dados em
+              Os serviços de terceiros utilizados (Resend, Google Analytics e tawk.to) processam dados em
               infraestrutura que pode estar localizada fora do Brasil, incluindo os Estados Unidos.
               Essas transferências são realizadas com base nas salvaguardas previstas no art. 33 da
               LGPD, incluindo cláusulas contratuais padrão e conformidade com as políticas das
@@ -298,7 +319,7 @@ export default function Privacidade() {
               canais disponíveis em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">gov.br/anpd</a>.
             </p>
             <p style={{ marginTop: 16, fontSize: 13, color: "var(--muted)" }}>
-              Última revisão: janeiro de 2027.
+              Última revisão: junho de 2025.
             </p>
           </Reveal>
 
