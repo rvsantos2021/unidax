@@ -15,6 +15,14 @@ export const metadata = {
   title: "IA & Transformação | UNIDAX",
   description:
     "Transforme sua empresa com Inteligência Artificial aplicada ao negócio. A UNIDAX é sua parceira para a jornada AI First — da estratégia ao deploy em produção.",
+  alternates: {
+    canonical: '/ia',
+    languages: {
+      'pt-BR': 'https://www.unidax.com.br/ia',
+      'en-US': 'https://www.unidax.com.br/en/ai',
+      'x-default': 'https://www.unidax.com.br/ia',
+    },
+  },
 };
 
 /* ─────────────────────────────────────────────────────────────

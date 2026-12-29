@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { dict, routeMap, type Locale } from "@/lib/i18n";
 
 const MAX_INTEREST_LENGTH = 160;
 
@@ -21,13 +22,19 @@ function maskPhone(value: string): string {
     .replace(/^(\(\d{2}\) \d{5})(\d{1,4})/, "$1-$2");
 }
 
-export function ContactForm() {
+interface ContactFormProps {
+  lang?: Locale;
+}
+
+export function ContactForm({ lang = "pt-BR" }: ContactFormProps) {
   const router = useRouter();
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
   const [message, setMessage] = useState("");
   const [attribution, setAttribution] = useState<Record<string, string>>({});
   const [interest, setInterest] = useState("");
   const [phone, setPhone] = useState("");
+
+  const t = dict[lang].form;
 
   useEffect(() => {
     const url = new URL(window.location.href);
@@ -52,6 +59,7 @@ export function ContactForm() {
       ...Object.fromEntries(new FormData(form).entries()),
       ...attribution,
       interest: interest.trim().slice(0, MAX_INTEREST_LENGTH),
+      lang,
     };
 
     try {
@@ -61,13 +69,13 @@ export function ContactForm() {
         body: JSON.stringify(data),
       });
       const json = await response.json();
-      if (!response.ok) throw new Error(json.error || "Não foi possível enviar a mensagem.");
+      if (!response.ok) throw new Error(json.error || t.errorDefault);
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: "generate_lead", lead_source: "website_contact" });
-      router.push("/obrigado");
+      router.push(routeMap["thank-you"][lang]);
     } catch (error) {
       setStatus("error");
-      setMessage(error instanceof Error ? error.message : "Não foi possível enviar a mensagem.");
+      setMessage(error instanceof Error ? error.message : t.errorDefault);
     }
   }
 
@@ -76,54 +84,54 @@ export function ContactForm() {
       <input className="honeypot" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <div className="form-grid">
         <label htmlFor="field-name">
-          Nome
-          <input id="field-name" required name="name" autoComplete="name" placeholder="Seu nome" />
+          {t.name}
+          <input id="field-name" required name="name" autoComplete="name" placeholder={t.namePlaceholder} />
         </label>
         <label htmlFor="field-company">
-          Empresa
-          <input id="field-company" required name="company" autoComplete="organization" placeholder="Sua empresa" />
+          {t.company}
+          <input id="field-company" required name="company" autoComplete="organization" placeholder={t.companyPlaceholder} />
         </label>
       </div>
       <div className="form-grid">
         <label htmlFor="field-email">
-          E-mail
-          <input id="field-email" required type="email" name="email" autoComplete="email" placeholder="voce@empresa.com.br" />
+          {t.email}
+          <input id="field-email" required type="email" name="email" autoComplete="email" placeholder={t.emailPlaceholder} />
         </label>
         <label htmlFor="field-phone">
-          Telefone
+          {t.phone}
           <input
             id="field-phone"
             name="phone"
             type="tel"
             inputMode="numeric"
             autoComplete="tel"
-            placeholder="(00) 00000-0000"
+            placeholder={t.phonePlaceholder}
             value={phone}
             onChange={(e) => setPhone(maskPhone(e.target.value))}
           />
         </label>
       </div>
       <label htmlFor="field-interest">
-        Interesse principal
+        {t.interest}
         <input
           id="field-interest"
           name="interest"
           value={interest}
           maxLength={MAX_INTEREST_LENGTH}
           onChange={(event) => setInterest(event.target.value)}
-          placeholder="Ex.: agentes de IA, dados, sistemas"
+          placeholder={t.interestPlaceholder}
         />
       </label>
       <label htmlFor="field-message">
-        Como podemos ajudar?
-        <textarea id="field-message" required name="message" rows={6} placeholder="Conte brevemente o desafio ou oportunidade que você quer discutir." />
+        {t.message}
+        <textarea id="field-message" required name="message" rows={6} placeholder={t.messagePlaceholder} />
       </label>
       <label className="consent" htmlFor="field-consent">
         <input id="field-consent" required type="checkbox" name="consent" value="yes" />
-        <span>Concordo em ser contatado pela UNIDAX sobre esta solicitação.</span>
+        <span>{t.consent}</span>
       </label>
       <button className="btn btn-primary" disabled={status === "loading"}>
-        {status === "loading" ? "Enviando…" : "Enviar mensagem"}
+        {status === "loading" ? t.submitting : t.submit}
       </button>
       <p
         id="form-error-message"

@@ -1,0 +1,996 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Criar `lib/i18n.ts` — dicionário, mapa de rotas e utilitários": [
+      {
+        "executionId": "5f672c90-7ab9-4ac2-b4b5-9316071127bc",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798555844717
+      },
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556340067
+      },
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556582250
+      }
+    ],
+    "1.1 Definir o tipo `Locale`, as constantes `locales` e `defaultLocale`": [
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556569870
+      }
+    ],
+    "1.2 Implementar a constante `routeMap` com todos os 21 pares pt-BR ↔ en-US da tabela do Req 9": [
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556573570
+      }
+    ],
+    "1.3 Implementar `getAlternateRoute(pathname, targetLocale)` com suporte a slugs dinâmicos": [
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556576162
+      }
+    ],
+    "1.4 Implementar o objeto `dict` com o tipo `UIStrings` e todas as chaves para `pt-BR` e `en-US` (nav, footer, langSwitcher, form, cookie, notFound, cta)": [
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556579040
+      }
+    ],
+    "1.5 Escrever assertions unitárias para as Propriedades 1–3: bijetividade de `getAlternateRoute`, completude de `routeMap`, cobertura total do dicionário": [
+      {
+        "executionId": "92e4d27f-12c8-406d-bd77-e90196d335cf",
+        "chatSessionId": "sess_f5136825-55d0-430e-ac90-9c901a1ae506",
+        "timestamp": 1798556581822
+      }
+    ],
+    "2.1 Adicionar variantes en-US de `site`, `stats`, `aiServices`, `methodology`, `ecosystem`, `enterpriseServices` como constantes separadas no mesmo arquivo": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556885109
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556905104
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557016872
+      }
+    ],
+    "2.2 Exportar a função `getContent(lang: Locale)` que retorna o objeto com as constantes corretas por locale": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556885471
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557033987
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557106474
+      }
+    ],
+    "2.3 Escrever assertions unitárias para a Propriedade 4: `getContent` retorna as mesmas chaves de nível superior para ambos os locales": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556885816
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557109327
+      }
+    ],
+    "3.1 Adicionar `aiLandingPagesEn` com as 3 entradas em inglês e slugs `custom-ai-development`, `ai-strategy-consulting`, `enterprise-ai-agents`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556886104
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556909207
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557019587
+      }
+    ],
+    "3.2 Adicionar `enterpriseLandingPagesEn` com as 6 entradas em inglês e slugs conforme a tabela do Req 9": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556886387
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557022110
+      }
+    ],
+    "3.3 Exportar `getSeoContent(lang: Locale)` que retorna os arrays corretos por locale": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556886602
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557024638
+      }
+    ],
+    "4.1 Adicionar parâmetros `lang: Locale` e `alternateUrl: string` a `buildLandingMetadata`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556886885
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556913135
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557008160
+      }
+    ],
+    "4.2 Adicionar `alternates.languages` com `pt-BR`, `en-US` e `x-default` apontando para pt-BR": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556887364
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557010827
+      }
+    ],
+    "4.3 Definir `openGraph.locale` como `en_US` ou `pt_BR` conforme o locale": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556887577
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557013369
+      }
+    ],
+    "5.1 Implementar leitura do cookie `unidax-lang` e redirecionamento de `/` → `/en` quando o valor for `en-US`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556887997
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557038843
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557112102
+      }
+    ],
+    "5.2 Configurar `matcher: ['/']` para que o middleware só intercepte a raiz": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556888119
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557114605
+      }
+    ],
+    "6.1 Implementar o componente `\"use client\"` com as duas bandeiras (emoji ou SVG inline)": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556888302
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557047785
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557117765
+      }
+    ],
+    "6.2 Ao clicar, chamar `getAlternateRoute(currentPath, targetLocale)`, navegar com `router.push()` e gravar o cookie `unidax-lang`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556888459
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557123052
+      }
+    ],
+    "6.3 Espelhar o valor do cookie em `localStorage` sob a chave `unidax-lang`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556888916
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557125562
+      }
+    ],
+    "6.4 Aplicar indicador visual de seleção (opacidade) na bandeira do locale ativo": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556889192
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557128023
+      }
+    ],
+    "6.5 Definir `aria-label` localizado com base no locale ativo usando `dict[lang].langSwitcher`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556889451
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557130460
+      }
+    ],
+    "6.6 Envolver o acesso a `localStorage` em `try/catch` para navegadores que bloqueiam storage": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556889635
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557132903
+      }
+    ],
+    "7.1 Implementar o layout com `<html lang=\"en\">`, fontes e metadados base en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556889756
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557142992
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557843121
+      }
+    ],
+    "7.2 Instanciar `SiteHeader`, `Footer`, `AnalyticsBanner`, `AnalyticsConsent`, `LiveChat` e `BackToTop` passando `lang=\"en-US\"`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556889886
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557846764
+      }
+    ],
+    "7.3 Adicionar `hreflang` alternates globais nos metadados do layout": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890009
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557849508
+      }
+    ],
+    "8.1 Adicionar prop `lang: Locale` e derivar os links de navegação de `dict[lang].nav`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890137
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557147704
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557833982
+      }
+    ],
+    "8.2 Instanciar `LanguageSwitcher` passando `lang` e o `pathname` atual": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890281
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557836920
+      }
+    ],
+    "8.3 Atualizar o link \"Fale com um especialista\" para usar `routeMap.contact[lang]`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890426
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557839924
+      }
+    ],
+    "9.1 Adicionar prop `lang: Locale` e substituir todos os textos hardcoded por `dict[lang].footer`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890573
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557150540
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557826659
+      }
+    ],
+    "9.2 Substituir todos os hrefs hardcoded pelos valores correspondentes de `routeMap[key][lang]`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890784
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557830600
+      }
+    ],
+    "10.1 Adicionar prop `lang: Locale` e substituir todas as strings de UI por `dict[lang].form`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556890995
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557153898
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557852588
+      }
+    ],
+    "10.2 Incluir o campo `lang` no payload enviado para `/api/contact`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891095
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557855734
+      }
+    ],
+    "10.3 Atualizar o redirect pós-envio para `routeMap['thank-you'][lang]`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891206
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557858736
+      }
+    ],
+    "10.4 Manter comportamento inalterado quando `lang === 'pt-BR'`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891348
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557862270
+      }
+    ],
+    "11.1 Adicionar prop `lang: Locale` a `AnalyticsBanner` e substituir textos por `dict[lang].cookie`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891520
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557872494
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557911641
+      }
+    ],
+    "11.2 Usar `dict[lang].cookie.privacyHref` para o link \"Saiba mais\" / \"Learn more\"": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891671
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557914762
+      }
+    ],
+    "12.1 Incluir o campo `lang` no corpo do e-mail enviado via Resend": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891808
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557917639
+      }
+    ],
+    "13.1 Implementar o Server Component análogo a `app/page.tsx` usando `getContent('en-US')` e links apontando para rotas `/en/*`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556891927
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557926684
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798560246214
+      }
+    ],
+    "13.2 Definir metadados `title` e `description` em inglês com `alternates.languages`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556892452
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798560249160
+      }
+    ],
+    "14.1 Criar `app/en/ai/page.tsx` análogo a `app/ia/page.tsx` com conteúdo em inglês": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556892639
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557931731
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798560726182
+      }
+    ],
+    "14.2 Criar `app/en/ai/[slug]/page.tsx` com `generateStaticParams` usando `getSeoContent('en-US').aiLandingPages`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556892776
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798560729075
+      }
+    ],
+    "14.3 Definir metadados com `buildLandingMetadata(..., 'en-US')` incluindo hreflang para a rota pt-BR equivalente": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556892901
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561034341
+      }
+    ],
+    "15.1 Criar `app/en/services/page.tsx` análogo a `app/servicos/page.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893037
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557934869
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561037275
+      }
+    ],
+    "15.2 Criar `app/en/services/[slug]/page.tsx` com `generateStaticParams` usando `getSeoContent('en-US').enterpriseLandingPages`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893179
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561040282
+      }
+    ],
+    "15.3 Definir metadados com hreflang para a rota pt-BR equivalente": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893326
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561043587
+      }
+    ],
+    "16.1 Criar `app/en/about/page.tsx` análogo a `app/empresa/page.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893455
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557940982
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561047175
+      }
+    ],
+    "16.2 Criar `app/en/contact/page.tsx` passando `lang=\"en-US\"` para `ContactForm`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893610
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561050140
+      }
+    ],
+    "16.3 Criar `app/en/thank-you/page.tsx` em inglês com link de retorno para `/en`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893755
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561053997
+      }
+    ],
+    "16.4 Criar `app/en/solutions/page.tsx` análogo a `app/solucoes/page.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556893884
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561056792
+      }
+    ],
+    "16.5 Criar `app/en/privacy/page.tsx` análogo a `app/privacidade/page.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894019
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561059805
+      }
+    ],
+    "17.1 Criar `app/en/cases/page.tsx` e `app/en/cases/[slug]/page.tsx` consumindo o mesmo CMS com slugs inalterados": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894147
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557946446
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561123514
+      }
+    ],
+    "17.2 Criar `app/en/insights/page.tsx` e `app/en/insights/[slug]/page.tsx` com mesmo comportamento de fallback": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894316
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561069791
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561126948
+      }
+    ],
+    "18.1 Implementar a página 404 com textos em inglês usando `dict['en-US'].notFound`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894611
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561072993
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561130276
+      }
+    ],
+    "19.1 Atualizar metadados de `app/page.tsx`, `app/ia/page.tsx`, `app/servicos/page.tsx`, `app/empresa/page.tsx`, `app/contato/page.tsx` para incluir `alternates.languages`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894773
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561138654
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561507363
+      }
+    ],
+    "19.2 Atualizar `app/ia/[slug]/page.tsx` e `app/servicos/[slug]/page.tsx` via `buildLandingMetadata`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894873
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561143606
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561513855
+      }
+    ],
+    "20.1 Estender o script para validar que cada rota en-US definida em `routeMap` tem um arquivo de página correspondente em `app/en/`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556894986
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561147547
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561520628
+      }
+    ],
+    "21.1 Verificar que todas as 21 rotas en-US retornam HTTP 200": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895123
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561709037
+      }
+    ],
+    "21.2 Verificar que `<html lang=\"en\">` está presente em todas as rotas `/en/*` e `<html lang=\"pt-BR\">` nas demais": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895236
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561716621
+      },
+      {
+        "executionId": "f6e7decb-51f6-4ecd-b5a2-3420982b8102",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561853610
+      }
+    ],
+    "21.3 Verificar que `<link rel=\"alternate\" hreflang>` está presente no `<head>` de cada página em ambos os locales": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895384
+      },
+      {
+        "executionId": "f6e7decb-51f6-4ecd-b5a2-3420982b8102",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561859624
+      }
+    ],
+    "21.4 Verificar que o seletor de idioma navega corretamente em todas as rotas e persiste o cookie": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895531
+      },
+      {
+        "executionId": "f6e7decb-51f6-4ecd-b5a2-3420982b8102",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561864152
+      }
+    ],
+    "21.5 Verificar que `/` redireciona para `/en` quando o cookie `unidax-lang=en-US` está presente": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895676
+      },
+      {
+        "executionId": "f6e7decb-51f6-4ecd-b5a2-3420982b8102",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561867356
+      }
+    ],
+    "21.6 Executar `npm run check:routes`, `npm run typecheck` e `npm run lint` sem erros": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798556895806
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561529590
+      },
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561704315
+      }
+    ],
+    "4. Atualizar `lib/metadata.ts` para suportar locale e hreflang": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557013519
+      }
+    ],
+    "3. Atualizar `lib/seo-content.ts` — variantes en-US e `getSeoContent(lang)`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557025078
+      }
+    ],
+    "2. Atualizar `lib/content.ts` — variantes en-US e `getContent(lang)`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557109426
+      }
+    ],
+    "5. Criar `middleware.ts` na raiz do projeto": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557115023
+      }
+    ],
+    "6. Criar `components/language-switcher.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557133050
+      }
+    ],
+    "9. Atualizar `components/footer.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557831036
+      }
+    ],
+    "8. Atualizar `components/site-header.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557840163
+      }
+    ],
+    "7. Criar `app/en/layout.tsx` — layout raiz independente para en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557849826
+      }
+    ],
+    "10. Atualizar `components/contact-form.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557862536
+      }
+    ],
+    "11. Atualizar `components/analytics.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557915020
+      }
+    ],
+    "12. Atualizar `app/api/contact/route.ts`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798557918100
+      }
+    ],
+    "13. Criar homepage en-US: `app/en/page.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798560249395
+      }
+    ],
+    "14. Criar páginas de IA en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561034533
+      }
+    ],
+    "15. Criar páginas de Serviços en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561043734
+      }
+    ],
+    "16. Criar páginas institucionais e de suporte en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561060028
+      }
+    ],
+    "17. Criar páginas de Cases e Insights en-US": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561127086
+      }
+    ],
+    "18. Criar `app/en/not-found.tsx`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561130399
+      }
+    ],
+    "19. Adicionar hreflang às páginas pt-BR existentes": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561514582
+      }
+    ],
+    "20. Atualizar `scripts/check-routes.mjs`": [
+      {
+        "executionId": "920ab8e8-c395-4f48-b2ea-26b1d8225960",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561520972
+      }
+    ],
+    "21. Checklist manual pré-deploy": [
+      {
+        "executionId": "f6e7decb-51f6-4ecd-b5a2-3420982b8102",
+        "chatSessionId": "sess_e1075ba3-9715-47f9-b7a8-995005a21f39",
+        "timestamp": 1798561867490
+      }
+    ]
+  }
+}

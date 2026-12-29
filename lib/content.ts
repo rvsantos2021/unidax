@@ -42,6 +42,52 @@ export const enterpriseServices = [
 
 export const clients = ["Simpress", "UniCeub", "AMIB", "SNEF", "Cinemark"];
 
+// ─────────────────────────────────────────────
+// en-US variants
+// ─────────────────────────────────────────────
+
+export const siteEn = {
+  name: "UNIDAX",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.unidax.com.br",
+  email: process.env.CONTACT_TO || "contato@unidax.com.br",
+  phone: process.env.CONTACT_PHONE || "",
+  tagline: "AI applied to business transformation and efficiency.",
+  description:
+    "UNIDAX turns business challenges into technology, data, and artificial intelligence solutions — from strategy through implementation.",
+};
+
+export const statsEn = [
+  ["+100", "clients"],
+  ["+300", "projects"],
+  ["+280K", "hours"],
+  ["+35", "years of experience"],
+] as const;
+
+export const aiServicesEn = [
+  { number: "01", slug: "desenvolvimento", title: "Custom AI systems development", text: "Solutions designed for specific business processes, data, and goals — with production-ready architecture built to evolve." },
+  { number: "02", slug: "consultoria", title: "AI strategy and digital transformation consulting", text: "Diagnosis, prioritization, roadmap, and feasibility assessment to turn AI opportunities into executable initiatives." },
+  { number: "03", slug: "agentes", title: "AI agents for enterprises", text: "Agents capable of understanding context, querying knowledge, interacting with systems, and executing tasks under business rules." },
+] as const;
+
+export const methodologyEn = [
+  ["01", "Diagnosis", "Understand before implementing."],
+  ["02", "Strategy", "Prioritize what truly matters."],
+  ["03", "Pilot", "Prove value before scaling."],
+  ["04", "Implementation", "Turn proof into operation."],
+  ["05", "Evolution", "Let intelligence grow with the business."],
+] as const;
+
+export const ecosystemEn = ["OpenAI", "Azure AI", "Microsoft Copilot", "Anthropic", "Google", "AWS", "Open Source Models", "AI Agents", "RAG & integrations"];
+
+export const enterpriseServicesEn = [
+  ["ERP & Dynamics 365 Consulting", "Implementation, evolution, integration, and sustainment."],
+  ["Custom software development", "Tailored solutions for specific business needs."],
+  ["Data & Analytics", "Data transformed into information for better decisions."],
+  ["Power Platform", "Automation, applications, and enterprise productivity."],
+  ["Outsourcing & Squads", "Specialists to accelerate projects and initiatives."],
+  ["Support & Maintenance", "Continuity, evolution, and technology reliability."],
+] as const;
+
 export type Case = {
   slug: string; client: string; title: string; category: string; summary: string; status: "published" | "draft";
 };
@@ -73,6 +119,47 @@ export const insights: Insight[] = [
 export function getPublishedInsights() { return insights.filter((item) => item.status === "published"); }
 export function getInsight(slug: string) { return insights.find((item) => item.slug === slug && item.status === "published"); }
 export function getCase(slug: string) { return cases.find((item) => item.slug === slug); }
+
+// ─────────────────────────────────────────────
+// getContent(lang) — seletor por locale
+// ─────────────────────────────────────────────
+
+import type { Locale } from "@/lib/i18n";
+
+/**
+ * Returns the full set of static content constants for the given locale.
+ * `clients` is a list of proper nouns shared between both locales.
+ */
+export function getContent(lang: Locale) {
+  const isEn = lang === "en-US";
+  return {
+    site:               isEn ? siteEn               : site,
+    stats:              isEn ? statsEn              : stats,
+    aiServices:         isEn ? aiServicesEn         : aiServices,
+    methodology:        isEn ? methodologyEn        : methodology,
+    ecosystem:          isEn ? ecosystemEn          : ecosystem,
+    enterpriseServices: isEn ? enterpriseServicesEn : enterpriseServices,
+    clients,
+  };
+}
+
+// ─────────────────────────────────────────────
+// Property 4 assertion — same top-level keys for both locales
+// ─────────────────────────────────────────────
+
+if (process.env.NODE_ENV === "development") {
+  const ptKeys = Object.keys(getContent("pt-BR")).sort();
+  const enKeys = Object.keys(getContent("en-US")).sort();
+  const ptSer = JSON.stringify(ptKeys);
+  const enSer = JSON.stringify(enKeys);
+  if (ptSer !== enSer) {
+    throw new Error(
+      `[content] Property 4 violation: getContent() top-level keys differ between locales.\n` +
+      `  pt-BR: ${ptSer}\n` +
+      `  en-US: ${enSer}`
+    );
+  }
+}
 
 export type Solution = {
   slug: string;

@@ -49,6 +49,17 @@ const heroImages = [
   { src: assetPath("/assets/img/hero.webp"), alt: "UNIDAX — transformação empresarial com IA" },
 ];
 
+export const metadata = {
+  alternates: {
+    canonical: '/',
+    languages: {
+      'pt-BR': 'https://www.unidax.com.br/',
+      'en-US': 'https://www.unidax.com.br/en',
+      'x-default': 'https://www.unidax.com.br/',
+    },
+  },
+};
+
 export default async function Home() {
   const [cases, insights] = await Promise.all([
     getCasesCMS(),

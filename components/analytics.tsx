@@ -1,6 +1,7 @@
 "use client";
 import Script from "next/script";
 import { useEffect, useState } from "react";
+import { dict, type Locale } from "@/lib/i18n";
 
 const KEY = "unidax-analytics-consent";
 export const CONSENT_EVENT = "unidax-consent-change";
@@ -48,7 +49,7 @@ const BANNER_STYLE: React.CSSProperties = {
   flexWrap: "wrap",
 };
 
-export function AnalyticsBanner() {
+export function AnalyticsBanner({ lang = "pt-BR" }: { lang?: Locale }) {
   const [status, setStatus] = useState<"loading" | "show" | "hide">("loading");
   useEffect(() => {
     setStatus(readConsent() === null ? "show" : "hide");
@@ -62,29 +63,29 @@ export function AnalyticsBanner() {
     window.dispatchEvent(new CustomEvent(CONSENT_EVENT));
     setStatus("hide");
   };
+  const c = dict[lang].cookie;
   return (
     <aside
       className="cookie-banner"
       style={BANNER_STYLE}
       role="dialog"
-      aria-label="Prefer&#234;ncias de privacidade"
+      aria-label={c.title}
     >
       <div>
-        <strong>Privacidade e ferramentas do site</strong>
+        <strong>{c.title}</strong>
         <p style={{ margin: "5px 0 0", color: "#b9c3ca", fontSize: 13 }}>
-          Usamos cookies opcionais de analytics e chat ao vivo para entender o uso
-          do site, melhorar a experi&#234;ncia e facilitar o atendimento. Voc&#234; pode recusar.
+          {c.body}
         </p>
-        <a href="/privacidade" style={{ color: "#fff", textDecoration: "underline" }}>
-          Saiba mais
+        <a href={c.privacyHref} style={{ color: "#fff", textDecoration: "underline" }}>
+          {c.learnMore}
         </a>
       </div>
       <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
         <button className="btn btn-ghost" onClick={() => save("rejected")}>
-          Recusar
+          {c.reject}
         </button>
         <button className="btn btn-primary" onClick={() => save("accepted")}>
-          Aceitar m&#233;tricas
+          {c.accept}
         </button>
       </div>
     </aside>

@@ -27,6 +27,7 @@ const schema = z.object({
   fbclid: z.string().trim().max(300).optional(),
   landingPage: z.string().url().max(1000).optional(),
   referrer: z.string().max(1000).optional(),
+  lang: z.enum(["pt-BR", "en-US"]).optional(),
 });
 
 function attribution(data: z.infer<typeof schema>) {
@@ -92,6 +93,7 @@ export async function POST(request: Request) {
     if (parsed.data.website) return NextResponse.json({ ok: true });
 
     const { name, company, email, phone, interest, message } = parsed.data;
+    const lang = parsed.data.lang ?? "pt-BR";
     const tracking = attribution(parsed.data);
     const apiKey = process.env.RESEND_API_KEY;
     const to = process.env.CONTACT_TO || "contato@unidax.com.br";
@@ -105,6 +107,7 @@ export async function POST(request: Request) {
       text: [
         `Nome: ${name}`, `Empresa: ${company}`, `E-mail: ${email}`,
         `Telefone: ${phone || "Não informado"}`, `Interesse principal: ${interest || "Não informado"}`,
+        `Idioma: ${lang}`,
         "", "Atribuição:", `Origem: ${tracking.source}`, `Mídia: ${tracking.medium}`,
         `Campanha: ${tracking.campaign || "—"}`, `Conteúdo: ${tracking.content || "—"}`,
         `Termo: ${tracking.term || "—"}`, `Landing page: ${tracking.landingPage || "—"}`,

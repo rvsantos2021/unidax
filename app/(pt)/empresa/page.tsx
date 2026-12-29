@@ -6,7 +6,7 @@ import { Reveal } from "@/components/reveal";
 import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 import { site } from "@/lib/content";
 import Link from "next/link";
-export const metadata = { title: "A UNIDAX", description: "Conheça a UNIDAX: mais de 35 anos de experiência em tecnologia empresarial, dados e IA aplicada à transformação de negócios.", alternates: { canonical: "/empresa" } };
+export const metadata = { title: "A UNIDAX", description: "Conheça a UNIDAX: mais de 35 anos de experiência em tecnologia empresarial, dados e IA aplicada à transformação de negócios.", alternates: { canonical: "/empresa", languages: { 'pt-BR': 'https://www.unidax.com.br/empresa', 'en-US': 'https://www.unidax.com.br/en/about', 'x-default': 'https://www.unidax.com.br/empresa' } } };
 export default function Empresa(){
   const impactStats = [
     { value: "+100",  label: "clientes atendidos pela UNIDAX" },

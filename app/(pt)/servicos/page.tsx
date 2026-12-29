@@ -32,6 +32,14 @@ export const metadata: Metadata = {
     description:
       "Tecnologia empresarial completa: ERP, Dynamics 365, desenvolvimento de sistemas, dados, Power Platform, squads e sustentação. +35 anos transformando empresas.",
   },
+  alternates: {
+    canonical: '/servicos',
+    languages: {
+      'pt-BR': 'https://www.unidax.com.br/servicos',
+      'en-US': 'https://www.unidax.com.br/en/services',
+      'x-default': 'https://www.unidax.com.br/servicos',
+    },
+  },
 };
 
 /* ─────────────────────────────────────────────────────────────

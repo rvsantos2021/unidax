@@ -6,11 +6,19 @@ interface PageHeroProps {
   title: string;
   text: string;
   cta?: string;
+  ctaHref?: string;
   /** URL da imagem de fundo do hero. Sobrescreve a imagem padrão definida no CSS. */
   image?: string;
 }
 
-export function PageHero({ eyebrow, title, text, cta = "Fale com um especialista", image }: PageHeroProps) {
+export function PageHero({
+  eyebrow,
+  title,
+  text,
+  cta = "Fale com um especialista",
+  ctaHref = "/contato",
+  image,
+}: PageHeroProps) {
   const style = image
     ? ({ "--page-hero-image": `url('${image}')` } as React.CSSProperties)
     : undefined;
@@ -21,7 +29,7 @@ export function PageHero({ eyebrow, title, text, cta = "Fale com um especialista
         <div className="eyebrow light">{eyebrow}</div>
         <h1>{title}</h1>
         <p>{text}</p>
-        <Link className="btn btn-primary" href="/contato">{cta} <ArrowIcon /></Link>
+        <Link className="btn btn-primary" href={ctaHref}>{cta} <ArrowIcon /></Link>
       </div>
     </section>
   );

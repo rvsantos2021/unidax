@@ -5,15 +5,30 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ArrowIcon, MenuIcon, XIcon } from "./icons";
 import { assetPath } from "@/lib/assets";
+import { dict, routeMap, type Locale } from "@/lib/i18n";
+import { LanguageSwitcher } from "@/components/language-switcher";
 
-const links = [["Home", "/"], ["IA & Transformação", "/ia"], ["Serviços", "/servicos"], ["Soluções", "/solucoes"], ["A UNIDAX", "/empresa"]] as const;
+interface SiteHeaderProps {
+  lang?: Locale;
+}
 
-export function SiteHeader() {
+export function SiteHeader({ lang = "pt-BR" }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
+
+  const nav = dict[lang].nav;
+  const ctaHref = routeMap["contact"][lang];
+
+  const links: [string, string][] = [
+    [nav.home,      lang === "en-US" ? "/en"          : "/"],
+    [nav.ia,        lang === "en-US" ? "/en/ai"       : "/ia"],
+    [nav.services,  lang === "en-US" ? "/en/services" : "/servicos"],
+    [nav.solutions, lang === "en-US" ? "/en/solutions": "/solucoes"],
+    [nav.about,     lang === "en-US" ? "/en/about"    : "/empresa"],
+  ];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
@@ -96,8 +111,9 @@ export function SiteHeader() {
               {label}
             </Link>
           ))}
-          <Link href="/contato" className="header-cta" onClick={closeMenu}>
-            Fale com um especialista <ArrowIcon />
+          <LanguageSwitcher currentLang={lang} currentPath={pathname} />
+          <Link href={ctaHref} className="header-cta" onClick={closeMenu}>
+            {nav.cta} <ArrowIcon />
           </Link>
         </nav>
         <button
