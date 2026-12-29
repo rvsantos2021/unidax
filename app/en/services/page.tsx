@@ -579,8 +579,6 @@ export default function EnServicesPage() {
 
       {/* ── Final CTA ── */}
       <CtaSection
-        href="/en/contact"
-        label="Talk to an expert"
         title="Where does your operation need to evolve?"
         text="We can start with AI, data, systems, processes, or integration. No template, no empty promises."
         label="Talk to an expert"

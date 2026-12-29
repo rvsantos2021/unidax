@@ -418,8 +418,6 @@ export default async function SolutionsPage() {
 
       {/* ── CTA ── */}
       <CtaSection
-        href="/en/contact"
-        label="Talk to an expert"
         title="What challenge does your operation face today?"
         text="Let&apos;s map the right solutions for your context — no template, no vague promises."
         label="Start a conversation"

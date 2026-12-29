@@ -544,8 +544,6 @@ export default function EnAiPage() {
       </section>
 
       <CtaSection
-        href="/en/contact"
-        label="Talk to an expert"
         title="Have a use case in mind?"
         text="We'll evaluate the problem, data, feasibility, and next step — with no commitment required."
         label="Talk to UNIDAX"

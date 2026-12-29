@@ -460,8 +460,6 @@ export default async function EnHomePage() {
       )}
 
       <CtaSection
-        href="/en/contact"
-        label="Talk to an expert"
         title="What challenge does your business need to solve?"
         text="The answer might lie in AI. Or in data, processes, systems, or integration. The first step is understanding the problem."
         label="Talk to an expert"

@@ -201,8 +201,6 @@ export default function AboutPage() {
       </section>
 
       <CtaSection
-        href="/en/contact"
-        label="Talk to an expert"
         title="Ready to talk about the next step?"
         text="Share the challenge. The technology comes after."
         label="Talk to UNIDAX"
