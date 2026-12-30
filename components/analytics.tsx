@@ -1,5 +1,6 @@
 "use client";
 import Script from "next/script";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { dict, type Locale } from "@/lib/i18n";
 
@@ -76,9 +77,9 @@ export function AnalyticsBanner({ lang = "pt-BR" }: { lang?: Locale }) {
         <p style={{ margin: "5px 0 0", color: "#b9c3ca", fontSize: 13 }}>
           {c.body}
         </p>
-        <a href={c.privacyHref} style={{ color: "#fff", textDecoration: "underline" }}>
+        <Link href={c.privacyHref} style={{ color: "#fff", textDecoration: "underline" }} target="_blank" rel="noopener noreferrer">
           {c.learnMore}
-        </a>
+        </Link>
       </div>
       <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
         <button className="btn btn-ghost" onClick={() => save("rejected")}>

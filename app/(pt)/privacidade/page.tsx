@@ -1,5 +1,6 @@
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
+import Link from "next/link";
 
 export const metadata = {
   title: "Política de Privacidade | UNIDAX",
@@ -311,7 +312,7 @@ export default function Privacidade() {
             </p>
             <ul style={{ paddingLeft: 20, lineHeight: 2.2, marginTop: 12, fontSize: 14 }}>
               <li><strong>E-mail:</strong> <a href="mailto:contato@unidax.com.br">contato@unidax.com.br</a></li>
-              <li><strong>Site:</strong> <a href="/contato">unidax.com.br/contato</a></li>
+              <li><strong>Site:</strong> <Link href="/contato">unidax.com.br/contato</Link></li>
             </ul>
             <p style={{ marginTop: 16 }}>
               Caso não obtenha resposta satisfatória, você pode apresentar reclamação à{" "}

@@ -1,5 +1,6 @@
 import { ArrowIcon } from "./icons";
 import Link from "next/link";
+import { assetPath } from "@/lib/assets";
 
 interface PageHeroProps {
   eyebrow: string;
@@ -20,7 +21,7 @@ export function PageHero({
   image,
 }: PageHeroProps) {
   const style = image
-    ? ({ "--page-hero-image": `url('${image}')` } as React.CSSProperties)
+    ? ({ "--page-hero-image": `url('${assetPath(image)}')` } as React.CSSProperties)
     : undefined;
   return (
     <section className="page-hero" style={style}>

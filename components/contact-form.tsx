@@ -3,6 +3,7 @@
 import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { dict, routeMap, type Locale } from "@/lib/i18n";
+import { assetPath } from "@/lib/assets";
 
 const MAX_INTEREST_LENGTH = 160;
 
@@ -63,7 +64,7 @@ export function ContactForm({ lang = "pt-BR" }: ContactFormProps) {
     };
 
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch(assetPath("/api/contact"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
