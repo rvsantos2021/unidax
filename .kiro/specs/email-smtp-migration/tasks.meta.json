@@ -1,0 +1,445 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1. Executar `npm install nodemailer` e `npm install -D @types/nodemailer` na raiz do projeto": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815680611
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815693638
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816251235
+      }
+    ],
+    "1.2. Verificar que `resend` permanece no `package.json` apenas até ser removido da rota (não remover ainda)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815680979
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815694961
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816259696
+      }
+    ],
+    "2.1. Remover o import de `resend` e toda a lógica de criação e uso do cliente Resend": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815681165
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816288367
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816337307
+      }
+    ],
+    "2.2. Adicionar o import de `nodemailer`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815681330
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816339724
+      }
+    ],
+    "2.3. Implementar a função `buildSmtpTransport()` que lê `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` e retorna um `Transporter` configurado com `requireTLS: true` e timeouts de 10 s, ou `null` quando credenciais estiverem ausentes": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815681492
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816342870
+      }
+    ],
+    "2.4. Implementar a lógica de seleção de modo TLS: `secure = (port === 465)`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815681640
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816345965
+      }
+    ],
+    "2.5. Extrair a construção do corpo do e-mail para a função pura `buildEmailText(data, tracking)`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815681770
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816350484
+      }
+    ],
+    "2.6. Substituir o bloco de envio Resend pelo bloco Nodemailer: verificar `buildSmtpTransport() === null` → 503; `transporter.sendMail()` em try/catch → 502 em caso de erro": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815682035
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816375611
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816414487
+      }
+    ],
+    "2.7. Garantir que o campo `Reply-To` é populado com o e-mail do visitante": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815682388
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816417458
+      }
+    ],
+    "2.8. Garantir que `SMTP_FROM` é o campo `from` com fallback para `UNIDAX Site <noreply@unidax.com.br>`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815682762
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816421332
+      }
+    ],
+    "2.9. Garantir que `CONTACT_TO` continua sendo o destinatário; remover a leitura de `CONTACT_FROM`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815682914
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816424920
+      }
+    ],
+    "3.1. Executar `npm uninstall resend` após a rota estar completamente migrada": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683057
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816431627
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816460888
+      }
+    ],
+    "3.2. Confirmar que nenhum outro arquivo em `app/` ou `components/` importa `resend`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683318
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816463940
+      }
+    ],
+    "4.1. Adicionar ao `.env.example` as variáveis `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` e `SMTP_FROM` com valores comentados de exemplo": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683546
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816436054
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816768304
+      }
+    ],
+    "4.2. Marcar `RESEND_API_KEY` como `# REMOVIDO — substituído por SMTP_*` no `.env.example`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683689
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816771169
+      }
+    ],
+    "4.3. Remover ou renomear `CONTACT_FROM` para `SMTP_FROM` no `.env.example`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683830
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816773680
+      }
+    ],
+    "4.4. Adicionar as variáveis SMTP ao `.env.local` de desenvolvimento com os valores reais do servidor de e-mail da UNIDAX": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815683986
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817170708
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817188993
+      }
+    ],
+    "4.5. Atualizar a tabela de variáveis de ambiente na documentação do projeto (steering `tech.md` ou `README`)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815684344
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817174443
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817192170
+      }
+    ],
+    "5.1. Escrever teste PBT: `buildSmtpTransport` retorna `null` para todas as combinações de credenciais ausentes (Property 2 — Requirements 2.1)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815684658
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817222343
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818011342
+      }
+    ],
+    "5.2. Escrever teste PBT: `buildSmtpTransport` cria transporter com `secure = true` apenas quando `SMTP_PORT = 465` e `secure = false` para qualquer outro valor (Property 1 — Requirements 1.3, 1.4)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815685143
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818015010
+      }
+    ],
+    "5.3. Escrever teste PBT: `buildEmailText` retorna string contendo `name`, `company`, `email` e `message` para todos os payloads válidos (Property 3 — Requirement 3.6)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815685487
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818017699
+      }
+    ],
+    "5.4. Escrever teste PBT: payloads com `website` não vazio nunca chamam `sendMail` (Property 4 — Requirement 3.3)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815685768
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818020414
+      }
+    ],
+    "5.5. Escrever teste PBT: erros do SMTP nunca expõem `SMTP_HOST`, `SMTP_USER` ou `SMTP_PASS` na resposta (Property 5 — Requirements 2.2, 4.2)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815685988
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818023359
+      }
+    ],
+    "5.6. Escrever testes de exemplo: HTTP 400 em payload inválido (Zod), HTTP 429 na 9ª requisição do mesmo IP, HTTP 413 acima de 16 KB, HTTP 503 sem credenciais, HTTP 200 com honeypot preenchido (Requirements 3.1, 3.2, 3.3, 3.5)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815686154
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818026747
+      }
+    ],
+    "5.7.* Escrever teste de edge case: mock SMTP que nunca responde; rota retorna 502 dentro de 10 s (Requirement 4.3)": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815686717
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818029977
+      }
+    ],
+    "6.1. Executar `npm run typecheck` sem erros": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815686954
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818035587
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818315791
+      }
+    ],
+    "6.2. Executar `npm run lint` sem erros": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815687226
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818318605
+      }
+    ],
+    "6.3. Executar `npm run build` para confirmar que o build de produção passa": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815687655
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818321793
+      }
+    ],
+    "6.4. Testar o formulário de contato em ambiente de staging com credenciais SMTP reais e confirmar recebimento do e-mail em `CONTACT_TO`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798815688081
+      },
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818325460
+      }
+    ],
+    "1. Instalar o pacote Nodemailer e seus tipos": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816260217
+      }
+    ],
+    "2. Refatorar `app/api/contact/route.ts`": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816425251
+      }
+    ],
+    "3. Remover a dependência do Resend": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798816464039
+      }
+    ],
+    "4. Atualizar variáveis de ambiente": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798817192626
+      }
+    ],
+    "5. Testes de propriedade e exemplos": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818030373
+      }
+    ],
+    "6. Verificação de qualidade e deploy": [
+      {
+        "executionId": "5f352441-d6a6-41ee-aae5-c9c180addc49",
+        "chatSessionId": "sess_5a702232-4019-493a-8984-2b54adcd6105",
+        "timestamp": 1798818325620
+      }
+    ]
+  }
+}

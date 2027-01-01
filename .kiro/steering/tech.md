@@ -66,9 +66,12 @@ Three files form the data layer — use them in this order of preference:
 | `SANITY_DATASET` | No | Defaults to `production` |
 | `SANITY_API_VERSION` | No | Defaults to `2025-01-01` |
 | `SANITY_API_TOKEN` | No | Authenticated/draft Sanity access |
-| `RESEND_API_KEY` | Yes (prod) | Email delivery — API route returns 503 if absent |
+| `SMTP_HOST` | No (dev) / **Yes** (prod) | Hostname do servidor SMTP; obrigatório em produção |
+| `SMTP_PORT` | No | Porta SMTP — `587` (STARTTLS, padrão) ou `465` (TLS implícito) |
+| `SMTP_USER` | No (dev) / **Yes** (prod) | Usuário de autenticação SMTP (ex: `noreply@unidax.com.br`) |
+| `SMTP_PASS` | No (dev) / **Yes** (prod) | Senha da conta de e-mail SMTP |
+| `SMTP_FROM` | No | Cabeçalho `From` do e-mail; padrão `UNIDAX Site <noreply@unidax.com.br>` |
 | `CONTACT_TO` | No | Email recipient (default: `contato@unidax.com.br`) |
-| `CONTACT_FROM` | No | Sender display name + address |
 | `CRM_WEBHOOK_URL` | No | Optional CRM lead forwarding |
 
 ## Common Commands
